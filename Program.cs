@@ -18,6 +18,7 @@ public static class StatisticsHelper
         {
             Console.Write(arr[i] + " ");
         }
+        Console.WriteLine("");
     }
 
     public static double CalculateAverage(int[] values)
@@ -45,7 +46,9 @@ class Program
         int[] numbers = randArray(20);
 
         Console.WriteLine("Random array:");
+        StatisticsHelper.printArray(numbers);
 
-        printArray(numbers);
+        Console.WriteLine("Average:" + StatisticsHelper.CalculateAverage(numbers));
+
     }
 }
