@@ -76,7 +76,7 @@ class Program
     {
 
         Console.WriteLine("Greetings!");
-        int[] numbers = StatisticsHelper.randArray(20);
+        int[] numbers = StatisticsHelper.randArray(40);
 
         Console.WriteLine("Random array:");
         StatisticsHelper.printArray(numbers);
