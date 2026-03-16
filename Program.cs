@@ -65,6 +65,7 @@ class Program
         StatisticsHelper.printArray(numbers);
 
         Console.WriteLine("Average:" + StatisticsHelper.CalculateAverage(numbers));
+        Console.WriteLine("Max:" + StatisticsHelper.CalculateMax(numbers));
 
     }
 }
