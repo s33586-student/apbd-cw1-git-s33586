@@ -75,7 +75,7 @@ class Program
     static void Main(string[] args)
     {
 
-        Console.WriteLine("Greetings!");
+        Console.WriteLine("Greetings from main branch!");
         int[] numbers = StatisticsHelper.randArray(40);
 
         Console.WriteLine("Random array:");
