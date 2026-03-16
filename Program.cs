@@ -75,7 +75,7 @@ class Program
     static void Main(string[] args)
     {
 
-        Console.WriteLine("Greetings from main branch!");
+        Console.WriteLine("Greetings from both main and feature-conflict branches!");
         int[] numbers = StatisticsHelper.randArray(40);
 
         Console.WriteLine("Random array:");
