@@ -13,5 +13,12 @@ class Program
         {
             numbers[i] = random.Next(1, 100);
         }
+
+        Console.WriteLine("Random array:");
+
+        for (int i = 0; i < numbers.Length; i++)
+        {
+            Console.Write(numbers[i] + " ");
+        }
     }
 }
