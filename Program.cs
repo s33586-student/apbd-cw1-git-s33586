@@ -33,6 +33,22 @@ public static class StatisticsHelper
 
         return (double)sum / values.Length;
     }
+
+    public static int CalculateMax(int[] values)
+    {
+        if (values == null || values.Length == 0) { return 0; }
+        int max = values[0];
+
+        for (int i = 1; i < values.Length; i++)
+        {
+            if (max < values[i])
+            {
+                max = values[i];
+            }
+        }
+
+        return max;
+    }
     
 }
 
