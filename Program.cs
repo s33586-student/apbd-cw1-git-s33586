@@ -83,6 +83,7 @@ class Program
 
         Console.WriteLine("Average:" + StatisticsHelper.CalculateAverage(numbers));
         Console.WriteLine("Max:" + StatisticsHelper.CalculateMax(numbers));
+        Console.WriteLine("Min: " + StatisticsHelper.CalculateMin(numbers));
 
     }
 }
