@@ -1,5 +1,27 @@
 using System;
 
+public static class StatisticsHelper
+{
+    public static int[] randArray(int n) {
+        int[] numbers = new int[n];
+
+        for (int i = 0; i < numbers.Length; i++)
+        {
+            numbers[i] = random.Next(1, 100);
+        }
+
+        return numbers;
+    }
+
+    public static void printArray(int[] arr) {
+        for (int i = 0; i < arr.Length; i++)
+        {
+            Console.Write(arr[i] + " ");
+        }
+    }
+    
+}
+
 class Program
 {
     static void Main(string[] args)
@@ -7,18 +29,10 @@ class Program
         Random rand = new Random();
 
         Console.WriteLine("Greetings!");
-        int[] numbers = new int[20];
-
-        for (int i = 0; i < numbers.Length; i++)
-        {
-            numbers[i] = random.Next(1, 100);
-        }
+        int[] numbers = randArray(20);
 
         Console.WriteLine("Random array:");
 
-        for (int i = 0; i < numbers.Length; i++)
-        {
-            Console.Write(numbers[i] + " ");
-        }
+        printArray(numbers);
     }
 }
