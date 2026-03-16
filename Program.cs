@@ -3,6 +3,7 @@ using System;
 public static class StatisticsHelper
 {
     public static int[] randArray(int n) {
+        Random random = new Random();
         int[] numbers = new int[n];
 
         for (int i = 0; i < numbers.Length; i++)
@@ -56,10 +57,9 @@ class Program
 {
     static void Main(string[] args)
     {
-        Random rand = new Random();
 
         Console.WriteLine("Greetings!");
-        int[] numbers = randArray(20);
+        int[] numbers = StatisticsHelper.randArray(20);
 
         Console.WriteLine("Random array:");
         StatisticsHelper.printArray(numbers);
