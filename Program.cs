@@ -19,6 +19,19 @@ public static class StatisticsHelper
             Console.Write(arr[i] + " ");
         }
     }
+
+    public static double CalculateAverage(int[] values)
+    {
+        if (values == null || values.Length == 0) { return 0; }
+        int sum = 0;
+
+        for (int i = 0; i < values.Length; i++)
+        {
+            sum += values[i];
+        }
+
+        return (double)sum / values.Length;
+    }
     
 }
 
